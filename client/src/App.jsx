@@ -1,8 +1,9 @@
 import {  Route, Routes } from "react-router-dom";
-import Home from "./Components/Home";
+
 import Component from "./Components/Component";
 import Layout from "./Components/Layout";
 import Faq from "./Components/Faq";
+import Home from "./pages/home/Home";
 function App() {
   return (
     < div className="">
